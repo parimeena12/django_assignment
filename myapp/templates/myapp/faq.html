@@ -3,15 +3,41 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+</head>
+<body>
 {% extends 'myapp/base.html' %}
 
 {% block title %}FAQ{% endblock %}
-</head>
-<body>
 
 {% block content %}
-    <h1>Welcome to our website</h1>
-    <p>This is the faq page.</p>
+
+<h1>Frequently Asked Questions</h1>
+
+<details>
+    <summary>What is this website about?</summary>
+    <p>This website provides useful information and resources to visitors.</p>
+</details>
+
+<details>
+    <summary>How can I contact you?</summary>
+    <p>You can contact us through the Contact Us page.</p>
+</details>
+
+<details>
+    <summary>Can I submit a query?</summary>
+    <p>Yes. Visit the Contact Us page and fill out the query form.</p>
+</details>
+
+<details>
+    <summary>Do I need to register to use this website?</summary>
+    <p>No registration is currently required.</p>
+</details>
+
+<details>
+    <summary>How can I get more information?</summary>
+    <p>Use the Contact Us form to send us your questions.</p>
+</details>
+
 {% endblock %}
 
 </body>

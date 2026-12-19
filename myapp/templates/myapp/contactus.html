@@ -2,10 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Contact</title>
-    <heading>Welcome to our website</heading>
+    {% extends 'myapp/base.html' %}
+    {% block title %}Contact{% endblock %}
   </head>
   <body>
-    <h1>This is the contact page</h1>
+     {% block content %}
+    <h1>Contact us</h1>
+    <form method ="POST">
+     {% csrf_token %}
+    <label>Name:</label>
+    <input type="text" name="name" required>
+    <br><br>
+    <label>Email :</label>
+    <input type="email" name="email" required>
+    <br><br>
+    <label>Subject :</label>
+    <input type="text" name="subject" required>
+    <br><br>
+    <label>Query :</label>
+    <input type="query" required>
+    <br><br>
+    <label>Mobile :</label>
+    <input type="tel" name="mobile" required>
+    <br><br>
+    
+    <button type ="submit">Submit</button>
+    <form>
+    {% endblock%}
   </body>
 </html>

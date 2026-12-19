@@ -2,10 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>content</title>
-    <heading>Welcome to our website</heading>
+     {% extends 'myapp/base.html' %}
+    {% block title %}content{% endblock %}
   </head>
   <body>
+   {% block content %}
     <h1>This is the content page</h1>
+    <p>Here you can find useful articles, information and resources.</p>
+
+   {% endblock %}
   </body>
 </html>
